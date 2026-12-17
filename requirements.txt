@@ -1,0 +1,5 @@
+flask
+apscheduler
+google-genai
+tzdata
+python-dotenv

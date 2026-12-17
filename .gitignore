@@ -1,0 +1,7 @@
+settings.env
+data.json
+progress_log.txt
+weaknesses.txt
+__pycache__/
+*.pyc
+.venv/
